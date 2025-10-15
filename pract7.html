@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <title>Практическая работа №7 JS</title>
+    </head>
+        <body>
+             <script>
+            //  Задание 1.    
+            let arrSquare = [
+                [1,2,3],
+                [4,5,6],
+                [7,8,9]
+            ];
+    // умножение в строку
+            for (let i = 0; i < arrSquare.length; i++){
+                let result = 1;
+                    for (let j = 0; j < arrSquare[i].length; j++){
+                        result = result * arrSquare[i][j];
+                    }
+                    alert(result);
+                }
+
+
+            //  умножение по столбикам
+                for (let i = 0; i < arrSquare.length; i++){
+                let result = 1;
+                    for (let j = 0; j < arrSquare[i].length; j++){
+                        result = result * arrSquare[j][i];
+                    }
+                    alert(result);
+                }
+
+
+             //  Задание 2.    
+               let array2 = [
+                [1,2,3],
+                [4,5,6],
+                [7,8,9]
+               ];
+                for (let i = 0; i < array2.length; i++){
+                    array2[i][array2.length - 1 -i] = 0;
+                    alert(JSON.stringify(array2));
+                }
+                 
+             //  Задание 3. 
+             
+              let arrSquare3 = [
+                [1,2,3],
+                [4,5,6],
+                [7,8,9]
+            ];
+            
+                
+                arrSquare3.reverse();
+                alert(JSON.stringify(arrSquare3));
+                 
+
+            //  Задание 4. 
+                let array4 = [
+                [1,2,3],
+                [4,5,6],
+                [7,8,9]
+            ];   
+                let rotated = [[],[],[]];
+                 for (let i = 0; i < array4.length; i++){
+                    for (let j = 0; j < array4.length; j++){
+                        rotated[array4.length - 1 - j][i] = array4[i][j];
+
+                    }
+                }
+                alert(JSON.stringify(rotated));
+
+            //  Задание 5.    
+                 let arrSquare5 = [
+                [1,2,3],
+                [4,5,6],
+                [7,8,9]
+            ];
+
+                arrSquare5.reverse();
+                for (let i = 0; i < arrSquare5.length; i++){
+                    if (i % 2 == 0){
+                        arrSquare5[i].reverse();
+                    }
+                }
+            alert(JSON.stringify(arrSquare5));
+
+             </script>
+        </body>
+</html>

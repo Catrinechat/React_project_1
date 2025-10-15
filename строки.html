@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+       <meta charset="utf-8">
+       <title>Строки</title>
+      
+    </head>
+    <body>
+        <script>
+            // let str1 = "Привет читающий слушатель!";//примитив
+            // let str2 = new String("Ещё один текст");//объект-обёртка
+            // alert(typeof str1);
+            // alert(typeof str2);
+            // let name = prompt("Введите своё имя:");
+            // alert("Приветствую вас слушатель \n\t" + name);
+
+            // let text = prompt("Введите строчку: ");
+            // let index = parseInt(prompt("Введи индекс буквы, которую ты хочешь получить из строки (например, 0 - первый символ): "));
+        //     alert("Символ на позиции " + index + " равен " + text[index]); 
+        // alert("Длина введённой строки: " + text.length );
+            
+        //   alert(text.toUpperCase());
+        //    alert(text.toLowerCase());
+
+        // let search = prompt("ВВедите текст для поиска: ");
+        // // alert(text.includes(search));
+
+        //   alert(text.indexOf(search));
+        //   alert(text.lastIndexOf(search));
+
+        // let startIndex = parseInt(prompt("Введите начальный индекс: "));
+        // let endIndex = parseInt(prompt("Введите конечный индекс (необязательно): "));
+        // endIndex = isNaN(endIndex) ? undefined : endIndex;
+        // alert(text.slice(startIndex, endIndex));
+        let text = prompt("Введите строку ")
+        let oldText = prompt("Введите текст, который вы хотите заменить");
+        let newText = prompt("Введите текст, который вы хотите вставить вместо предыдущего");
+        alert(text);
+        alert(text.replaceAll(oldText, newText));
+
+
+        </script>
+    </body>
+</html>

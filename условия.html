@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <title>Условные конструкции JS</title>
+    </head>
+        <body>
+             <div id="output"></div>
+             <script>
+               let a = Number(prompt("Введите число a: "));
+               let b = Number(prompt("Введите число b: "));
+
+            if (a > b) {
+                alert("a больше b")
+             }
+
+             else {
+                alert("b больше a")
+             }
+
+             if (a % 2 == 0) {
+                alert("Введённое число - чётное")
+             }
+              else{
+                alert("Введённое число - нечётное")
+              }
+       
+              let day = Number(prompt("Введите номер дня недели(1-7): "));
+              let dayName;
+
+
+              switch(day) {
+                  case 1: dayName = "Понедельник"; break
+                  case 2: dayName = "Вторник"; break
+                  case 3: dayName = "Понедельник"; break
+                  case 5: dayName = "Понедельник"; break
+                  case 6: dayName = "Понедельник"; break
+                  case 7: dayName = "Понедельник"; break;
+                  dafault: dayName = "Такого дня нет";
+              }
+
+              alert("Обозначение дня под номером" + day + " = " + dayName);
+
+
+              let age = Number(prompt("введите ваш возраст: "));
+              let carDrive = (age >= 18) ? "Можно водить машину" : "Нельзя пока";
+              alert(carDrive)
+
+
+             //  let booleanTest = true;
+
+            //   alert("Операторы сравнения: \n" + 
+            //           "a > b =" + (a > b) + "\n" + 
+            //           "a < b =" + (a < b) + "\n" +
+            //           "a == 10" + (a == "10") + "\n" +
+            //           "a === 10" + (a === "10") + "\n" +
+            //           "не booleanTest " + (!booleanTest) + "\n" +
+            //           "a != b " + (a != b) 
+            // );
+
+
+             </script>
+        </body>
+</html>

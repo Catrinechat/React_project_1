@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <title>Практическая работа №8</title>
+        <style>
+            @font-face{
+                src: url(Картинки/Unutterable.ttf);
+                font-family: 'Unutterable';
+            }
+            
+            .style_div{
+              border-top: 2px solid green;
+              float: left;
+              width: 40%;
+              word-spacing: 10px;
+              padding: 10px;
+            }
+           
+            h1{
+              text-decoration: underline overline green;
+              font-family: 'Unutterable';
+            }
+
+            span{
+            font-weight: 700;
+            font-style: italic;
+            font-family: 'Unutterable';
+            color:green;
+            }
+        </style>
+    </head>
+    <body>
+          <h2>CSS text-decoration</h2>
+          <div>
+            <p>Свойство text-decoration добавляет оформление текста в виде его подчёркивания, перечеркивания или линии над текстом. Одновременно можно применить более одного стиля, перечисляя значения через пробел:
+</p>
+</div>
+<div>
+    <ul>
+        <li>text-decoration: underline;</li>
+        <li>text-decoration: underline green;</li>
+        <li>text-decoration: overline;</li>
+        <li>text-decoration: line-thought;</li>
+        <li>text-decoration: underline overline;</li>
+        <li>text-decoration: underline overline dotted red;</li>
+    </ul>
+          </div>
+
+          <h1>CSS text-decoration</h1>
+          <div class="style_div">
+            <p>Свойство <span>text-decoration </span>добавляет оформление текста в виде его подчёркивания, перечеркивания или линии над текстом. Одновременно можно применить более одного стиля, перечисляя значения через пробел: </p>
+          </div>
+
+          <div class="style_div">
+    <ul>
+        <li>text-decoration: <span>underline;</span></li>
+        <li>text-decoration: <span>underline green;</span></li>
+        <li>text-decoration:<span>overline;</span></li>
+        <li>text-decoration: <span>line-thought;</span></li>
+        <li>text-decoration:<span>underline overline;</span></li>
+        <li>text-decoration: <span>underline overline dotted red;</span></li>
+    </ul>
+</div>
+    </body>
+</html>

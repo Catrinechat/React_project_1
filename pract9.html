@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <title>Практическая работа №9 JS</title>
+    </head>
+        <body>
+            <!-- Задача 2 -->
+               <label>Имя: <input type="text" id="firstName"> </label><br>
+               <label>Фамилия: <input type="text" id="lastName"> </label><br>
+               <label>Ставка за день: <input type="number" id="rate"> </label><br>
+               <label>Отработано дней: <input type="number" id="workDays"> </label><br>
+               <button id="calc" onclick="calculateSalary()">Рассчитать зарплату </button>
+               <p id="result"></p>
+
+             <script>
+                 class Employee{
+                    constructor(firstName,lastName,rate,workDays){
+                        this.firstName = firstName;
+                        this.lastName = lastName;
+                        this.rate = rate;
+                        this.workDays = workDays;
+                    }
+
+                    getSalary(){
+                        return this.rate * this.workDays;
+                    }
+                 }
+
+                 function calculateSalary(){
+                    let firstName = document.getElementById("firstName").value;
+                    let lastName = document.getElementById("lastName").value;
+                    let rate = document.getElementById("rate").value;
+                    let workDays = document.getElementById("workDays").value;
+
+                    let empl1 = new Employee(firstName,lastName,rate,workDays);
+                    document.getElementById("result").textContent = `Зарплата ${empl1.firstName} ${empl1.lastName} = ${empl1.getSalary()}руб.`;
+                    
+                 }
+
+
+             </script>
+        </body>
+</html>

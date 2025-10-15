@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+       <meta charset="utf-8">
+       <meta name="viewport" content="width=device-width, initial-scale=1.0">
+       <link rel="icon"  href="chaton.png" type="image/png">
+       <title>Практическая работа №12</title>
+       <style>
+         .custom-cursor{
+            cursor: url('resized-16x16-image.png'),auto;
+         }
+         body {
+              display: grid;
+              font-family: Arial, Helvetica, sans-serif;
+              grid-template-columns: 150px 1fr 300px;
+              grid-template-rows: auto 200px 1fr auto;
+              gap:10px;
+              min-height:100vh;
+              grid-template-areas: 
+              "nav header header"
+              "nav article aside"
+              "nav main aside"
+              "nav footer aside";
+         }
+
+            header {
+                grid-area: header;
+                background-color: bisque;
+                color: white;
+                padding:  20px;
+            }
+
+            nav{
+                grid-area: nav;
+                background-color: orangered;
+                color: white;
+                padding:  20px;
+            }
+             article{
+                grid-area: article;
+                background-color: rgb(8, 115, 79);
+                color: white;
+                padding:  20px;
+             }
+             main{
+                grid-area: main;
+                background-color: blueviolet;
+                color: white;
+                padding:  20px;
+             }
+             aside{
+                grid-area: aside;
+                background-color: aquamarine;
+                color: white;
+                padding:  20px;
+             }
+             footer{
+                grid-area: footer;
+                background-color: orange;
+                color: white;
+                padding:  20px;
+             }
+
+               @media (max-width: 768px) {
+                  body{
+                    grid-template-columns: 1fr;
+                    grid-template-rows: auto;
+                    grid-template-areas: 
+                    "header"
+                    "article"
+                    "nav"
+                    "main"
+                    "aside"
+                    "footer";
+
+                  }
+                  nav, article{
+                    height: 50px;
+                    background-color: brown;
+                    color: black;
+                  }
+               }
+       </style>
+    </head>
+
+    <body>
+        <header>Header</header>
+        <nav>Nav</nav>
+        <article>Article</article>
+        <main class="custom-cursor">Main</main>
+        <aside>Aside</aside>
+        <footer>Footer</footer>
+
+    </body>
+</html>

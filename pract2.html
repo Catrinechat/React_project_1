@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <title>Практическая работа №2</title>
+    </head>
+        <body>
+             <div id="output"></div>
+             <script>
+               let a = Number(prompt("Введите число a: "));
+               let b = Number(prompt("Введите число b: "));
+
+            if (a > b) {
+                alert("a больше b")
+             }
+
+             else {
+                alert("b больше a")
+             }
+
+             if (a % 2 == 0) {
+                alert("Введённое число - чётное")
+             }
+              else{
+                alert("Введённое число - нечётное")
+              }
+
+              let c = Number(prompt("Введите двузначное число (10-99): "));
+              if (c >= 10 && c <= 99) {
+                let number1 = Math.floor(c /10);
+                let number2 = c % 10;
+                if ( number1 > number2) {
+                     alert("Первая больше второй");
+                }
+                  else if (number1 < number2){
+                    alert("Вторая больше первой");
+                  }
+                  else {
+                    alert("Цифры равны");
+                  }
+              }
+ 
+        let R = Number(prompt("Введите число R:"));
+        let T = Number(prompt("Введите число T:"));
+        let result;
+        if (T < 0) {
+          result = 0;
+        }
+         else if (T > 0 && T <= 1){
+          result = Math.pow(R,2) - Math.sin(Math.pow(R,2) + T);
+         }
+         else{
+          result = Math.pow(T,2) -  Math.sin(Math.pow(R,2) + T);
+         }
+         alert("Результат формулы: " + result.toFixed(2));
+
+      let month = Number(prompt("Введите месяц числом (например, 1 - январь"));
+      let season;
+      if (month == 12 || month == 1 || month == 2)
+       {
+              season = "Зима";
+       }
+       else if (month == 3 || month == 4 || month == 5)
+       {
+              season = "Весна";
+       }
+       else if (month == 6 || month == 7 || month == 8)
+       {
+              season = "Лето";
+       }
+       else if (month == 9 || month == 10 || month == 11)
+       {
+              season = "Осень";
+       }
+       else {
+        season = "Ошибка, такого месяца нет";
+       }
+           alert("Результат:" + season);
+
+       </script>
+        </body>
+</html>
+              
+
+             

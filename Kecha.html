@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+       <meta charset="utf-8">
+       <meta name="keywords"  content="HTML, обучение, курсы, метаданные">
+       <meta name="description" content="Одностраничный сайт зоомагазина">
+       <meta name="author" content="Цветкова">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+       <link rel="icon"  href="chaton.png" type="image/png">
+       
+        <title>Зоомагазин Кеша</title>
+       <style>
+
+              @font-face{
+                src: url(Картинки/ofont.ru_MV-crooker.ttf);
+                font-family: 'ofont.ru_MV-crooker';
+               }
+
+
+             body{
+               background-color: rgb(254, 245, 233);
+                margin: 20px;
+                font-family: Arial;
+                border-radius: 10px;
+                font-size: large;
+            
+             }
+             .menu{
+                border: 5px solid green;
+                display: flex;
+                justify-content: flex-end;
+                flex-wrap: wrap;
+                padding: 10px;
+                align-items: center;
+               content:"«🐈🐾🐾";
+               font-family: 'ofont.ru_MV-crooker';
+               font-size: 25px;
+              
+             }
+           
+                 .custom-cursor{
+            cursor: url('resized-16x16-image.png'),auto;
+        }
+
+             .quote::before{
+               content:"🐈🐾🐾";
+            }
+
+             .menu img{
+                width: 140px;
+                border-radius: 10px;
+             }
+             a{
+                padding: 10px;
+                text-decoration: underline;
+                color: rgb(118, 22, 130);
+                text-align: center;
+             }
+              .menu a:hover{
+                background: rgb(78, 78, 153);
+                color: aqua;
+              }
+
+             h1{
+                   background: linear-gradient(45deg, rgb(220, 40, 112), rgb(90, 49, 139), rgb(15, 170, 30), rgb(126, 41, 108),rgb(157, 24, 77) );
+                    background-size: 300%;
+                -webkit-background-clip: text;
+                color: transparent;
+                animation: gradientText 8s infinite linear;
+             }
+              @keyframes gradientText{
+                0% {background-position: 0%;}
+                100% {background-position: 300%;}
+            }
+
+             h2{
+               color:rgb(81, 28, 131);
+               font-family: 'ofont.ru_MV-crooker';
+               font-weight: 10%;
+              
+             }
+
+             .container{
+                border: 5px solid green;
+                display: flex;
+                flex-direction: column;
+                padding: 10px;
+                margin: 10px;
+               
+             }
+
+             .container div{
+                 padding: 10px;
+                
+             }
+
+              .container div img{
+                width: 200px;
+                height: 170px;
+                margin: 10px;
+                border-radius: 5px;
+              }
+              .footer{
+               border-radius: 10px;
+               font-family: 'ofont.ru_MV-crooker';
+               font-size: 20px;
+               padding: 10px;
+               position: fixed;
+               background-color: rgb(214, 253, 217);
+               bottom: 0;
+               right: 0;
+              }
+
+              td, th{
+             text-align: center;
+              }
+              @media (max-width: 768px) {
+                  body{
+                    flex-wrap: 1fr;
+                    flex-grow: auto;
+                    flex-direction: column-reverse;
+
+                  }
+               }
+         form{
+         background-color: rgb(168, 127, 207);
+        padding: 15px;
+        border-radius: 8px;
+        box-shadow: 0px  0px 5px rgb(91, 176, 193);
+        transition: all 0.3s ease;
+       }
+  form:hover {
+     box-shadow: 10px 10px 5px rgb(55, 14, 207);
+     transition: all 0.3s ease;}
+             
+        </style>
+
+    </head>
+    <body>
+            <div class="menu">
+                <img src="Картинки/логотип зоо.jpeg">
+                <a href="#link1">О магазине</a>
+                <a href="#link2">Категории</a>
+                <a href="#link3">Цены</a>
+                <a href="#link4">Отзывы</a>
+                <a href="#link5">Контакты</a>
+            </div>
+            <div class="container">
+               <div>
+                  <h1 class="quote">Зоомагазин Кеша для ваших любимых домашних животных</h1>
+                  <h2 id="link1">О магазине</h2>
+                  <p class="custom-cursor, quote">В зоомагазине Кеша есть товары на любой вкус. Здесь вы можете подобрать любые аксессуары для домашних питомцев, включая рыбок, птичек, мелких и средних грызунов, а также собак и кошек
+                  </p> 
+                  <p class="custom-cursor">Широкий ассортимент кормов для ваших питомцев! Игрушки, которые развлекут даже самого активного питомца. </p>
+                  <p class="custom-cursor, quote">Средства по уходу за шерстью, уютные домики и лежанки для комфортного отдыха.</p>
+                  <p class="custom-cursor">Мы следим за новинками зооиндустрии и выбираем продукцию лучших отечественных и зарубежных брендов.</p>
+               </div>
+
+
+               <div>
+                  <h2   id="link2">Категории</h2>
+                  <ul>
+                     <li>Кошки</li>
+                     <li>Собаки</li>
+                     <li>Грызуны</li>
+                     <li>Птицы</li>
+                     <li>Рыбки</li>
+                  </ul>
+                  
+                  <img src="Картинки/кот на траве.jpg">
+                  <img src="Картинки/Пес.jpg">
+                  <img src="Картинки/грызуны.jpg">
+                  <img src="Картинки/попугаи.jpg">
+                  <img src="Картинки/рыбки.jpg">
+               </div>
+
+               <div>
+                 
+                  <h2 id="link3">Цены</h2>
+                 <table style="border-spacing: 5px; width: 80%;">
+                  <caption>Список товаров</caption>
+                  <thead style="background:rgb(104, 34, 142); color: rgb(127, 236, 236);">
+                     
+                <tr>
+                    <th>Категории</th>
+                     <th>Наименование</th> 
+                     <th>Цена</th>
+                     <th>Количество</th>
+                     <th>Сумма</th>
+
+                </tr>
+                   </thead>
+
+                   <tfoot style="background:rgb(50, 59, 182); color:aqua;">
+                  <tr>
+                     <td colspan="4"; align="right">Итого</td>
+                     <td>16250,00</td>
+                  </tr>
+                 </tfoot>
+
+                 <tbody style="background:rgb(226, 216, 232); color: rgb(38, 9, 40);">
+                <tr>
+                    <td rowspan="3">Корм</td>
+                    <td >Корм для грызунов</td>
+                    <td>650,00</td>
+                    <td>10</td>
+                    <td>6500,00</td>
+                 </tr>
+                 <tr>
+                    <td>Корм для кошек</td>
+                    <td>100,00</td>
+                    <td>10</td>
+                    <td>1000,00</td>
+                 </tr>
+                 <tr>
+                    <td>Корм для собак</td>
+                    <td>100,00</td>
+                    <td>10</td>
+                    <td>1000,00</td>
+                 </tr>
+<tr>
+    <td rowspan="2">Игрушки</td>
+    <td>Мячик</td>
+    <td>150,00</td>
+    <td>10</td>
+    <td>1500,00</td> 
+</tr>
+<tr>
+    <td>Кость</td>
+    <td>150,00</td>
+    <td>10</td>
+    <td>1500,00</td> 
+</tr>
+                
+
+
+<tr>
+                    <td>Одежда</td>
+                    <td>Комбинезон</td>
+                    <td>950,00</td>
+                    <td>5</td>
+                    <td>4750,00</td>
+                 </tr>
+
+                 </tbody>
+            </table>
+               </div>
+
+               <div>
+                   <h2 id="link4">Отзывы</h2>
+                   
+                    <h3>Введите свои данные</h3>
+            <form> 
+                <label>ФИО: <input type="text" name="fio"> </label><br>
+                <label>Возраст: <input type="number" name="age" min="0" max="120"> </label><br>
+                <label>Email: <input type="email" name="email"> </label><br>
+            </form>
+                   
+                   <h3>Оставьте свой отзыв: </h3>
+                  <p><form>
+                    <label>Комментарий: <br>
+                    <textarea name="comment" rows="5"  style="width: 100%; resize:vertical;"></textarea>
+                    </label>
+                </form></p>
+               </div>
+
+               <div>
+                   <h2 id="link5">Контакты</h2>
+                   <p>8(495)222-33-44</p>
+                   <p>zoomag@com.ru</p>
+               </div>
+
+               <div class="footer">
+                  <a href="#">В начало</a>
+               </div>
+
+            </div>
+    </body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <title>Переменные и типы данных</title>
+    </head>
+        <body>
+             <div id="output"></div>
+             <script>
+                 let numberNew = 7;
+                 let stringNew = "Привет всем слушателям курса!";
+                 let booleanNew = true;
+                 let nullNew = null;
+                 let undefinedNew;
+                 let objectNew = {name: "Ксения", age: 30};
+                 let arrayNew = ["text",1,2,3,4,5,6,7,8,9,10];
+                 let now = new Date();
+                 let out = `
+                 <b>Переменные: </b><br> 
+                   ${stringNew}<br>
+                   ${numberNew}<br>
+                   ${booleanNew}<br>
+                   ${nullNew}<br>
+                   ${undefinedNew}<br>
+                   ${JSON.stringify(objectNew)}<br>
+                   ${arrayNew}<br>
+                   ${now}<br>
+
+                 `;
+              document.getElementById("output").innerHTML = out;
+              alert("Привет слушатели!");
+
+             let conf = confirm("Хотите ли вы отправить сообщение?");
+             alert("Результат выбора пользователя: " + conf);
+
+             let prmt = prompt("Введите свой возраст: ");
+             alert("Результат ввода пользователя: " + prmt);
+
+             
+             </script>
+       </body>
+</html>

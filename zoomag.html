@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+       <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+       <link rel="icon"  href="chaton.png" type="image/png">
+       
+        <title>Зоомагазин Кеша</title>
+       <style>
+
+        .menu{
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            border: 3px solid  rgb(122, 179, 64);
+            gap: 10px;
+            padding: 10px;
+            border-radius: 10px;
+             content:"«🐈🐾🐾";
+        }
+       
+          .menu img{
+         width: 2fr;
+         border-radius: 10px;
+        
+        }
+      
+       
+            .custom-cursor{
+            cursor: url('resized-16x16-image.png'),auto;
+        }
+
+               .grid div{
+                    background-color: rgb(64, 175, 64);
+                    border: 1px solid greenyellow;
+                    font-family: Arial;
+                    font-size: 20px;
+                    color:bisque;
+                    text-align: center;
+                    padding: 10px 10px;
+                    border-radius: 10px;
+               }
+               .grid{
+                display: grid;
+                grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+                gap: 20px;
+                grid-auto-rows: auto; 
+
+                        
+               }
+               
+
+               .grid div:nth-child(1){
+                    grid-column: 1/-1;
+                    grid-row: 3/5;
+                }
+
+               .grid div:nth-child(7){
+                   grid-column: 1/-1;
+                   grid-row-start: 1 ;
+               }
+
+              .grid div:nth-child(8){
+                   grid-column: 1/3;
+                   grid-row-start: 5 ;
+               }
+             .grid div:nth-child(9){
+                   grid-column: 3/-1;
+                   grid-row: 5 ;
+               }
+               .footer a{
+                     border: 3px solid rgb(177, 206, 96);
+                     color: rgb(163, 185, 95);
+                     background-color: white;
+                     padding:  12px 20px;
+                     border-radius: 6px;
+                }
+                 .quote::before{
+               content:"🐈🐾🐾";
+            }
+
+            
+  
+       select{
+        margin: 5pz 0;
+        padding: 5px;
+       }
+       button{
+        margin: 5pz 0;
+        padding: 5px;
+        border-radius: 10px;
+       }
+             img{
+                width: 170px;
+                height: 140px;
+                gap: 10px;
+                border-radius: 10px;
+               }
+
+           
+       </style>                    
+
+    </head>
+       <body>
+        <div class="grid">
+            <div  class="custom-cursor">Элемент 1 
+                <h2 class="quote">Очень крутая цитата!</h2>
+             <img src="Картинки/кот на траве.jpg">
+                       <img src="Картинки/морск. свин.jpg">
+                       <img src="Картинки/Пес.jpg">
+                       <img src="Картинки/попугаи.jpg">
+                       <img src="Картинки/рыбки.jpg">             
+
+            </div>
+
+            <div>
+                 <Label>Язык программирования
+                <select name="language">
+                    <option>Python</option>
+                    <option>JavaScript</option>
+                    <option>C#</option>
+                    <option>React</option>
+                </select>
+               </Label>
+            </div>
+
+            <div >Элемент 3
+                
+            </div>
+
+            <div>Элемент 4</div>
+
+            <div>Элемент 5
+                
+                <label>Email: <input type="email" name="email"> </label><br>
+                <label>ФИО: <input type="text" name="fio"> </label><br>
+                <label>Возраст: <input type="number" name="age" min="0" max="120"> </label><br>
+            
+            </div>
+
+            <div>Элемент 6</div>
+
+            
+                 <div class="menu">
+            <img src="Картинки/логотип зоо.jpeg" alt="Логотип">
+            <h2 class="quote">Зоомагазин Кеша</h2>
+            <button type="submit">Отправить</button>
+            </div>
+
+            <div>Элемент 8
+                 <button type="submit">Отправить</button>
+            </div>
+
+            <div>Элемент 9
+                
+                   <button type="submit">Отправить</button>
+                   <button type="reset">Очистить поля</button>
+                   <button type="button" onclick="alert('Привет мир!')">Нажать для сообщения</button>
+
+            </div>
+        </div>
+
+    
+      
+     
+    
+       </body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <title>Практическая работа №10 JS</title>
+        <style>
+             body{
+                font-family: Arial;
+                padding: 20px;
+             }
+            .controls {
+                 margin-bottom: 20px;
+                 width: max-content;
+            }
+        .controls label{
+              display: block;
+              margin-bottom: 10px;
+          }
+
+        </style>
+    </head>
+    <body>
+        <div class="controls">
+            <fieldset>
+                <legend>Выберите фильтр: </legend>
+        <label><input type="radio" name="filter" value="blur">Размытие</label>
+        <label><input type="radio" name="filter" value="brightness">Яркость</label>
+        <label><input type="radio" name="filter" value="contrast">Контраст</label>
+        <label><input type="radio" name="filter" value="grayscale">Оттенки серого</label>
+    <label><input type="radio" name="filter" value="hue-rotate">Оттенок-поворот</label>
+        <label><input type="radio" name="filter" value="invert">Инверсия</label>
+         <label><input type="radio" name="filter" value="opacity">Непрозрачность</label>
+          <label><input type="radio" name="filter" value="saturate">Насыщенность</label>
+           <label><input type="radio" name="filter" value="sepia">Сепия</label>
+            
+
+            </fieldset>
+            <br>
+            <label>
+                Интенсивность фильтра: 
+                <input type="range" id="range" min="0" max="200"  value="100">
+                <span  id="rangeValue">100</span>
+            </label>
+               <br>
+               <label>
+                Размер фото(%):
+                     <input type="number" id="sizeInput" value="100">
+               </label>
+            
+        </div>
+
+        <img  id="photo" src="Картинки/CHAT.jpg" width="400" alt="Фото">
+
+
+        <script>
+              let photo = document.getElementById("photo");
+              let range = document.getElementById("range");
+              let rangeValue = document.getElementById("rangeValue");
+              let currentFilter = "blur";
+              let originalWidth = 0;
+              let sizeInput = document.getElementById('sizeInput');
+
+
+              photo.addEventListener('load', function (event){
+                   originalWidth = photo.naturalWidth;
+                   photo.style.width = originalWidth + 'px';
+                   updateFilter();
+         });
+              range.addEventListener('input', function(event){
+                rangeValue.textContent = range.value;
+                updateFilter();
+              }
+            );
+
+            sizeInput.addEventListener('input', function (event){
+                let percent = sizeInput.value;
+                if (originalWidth){
+                    photo.style.width = (originalWidth * percent / 100) + "px";
+                }
+               
+            });
+
+            document.querySelectorAll('input[name="filter"]').forEach(radio => {
+                radio.addEventListener('change', function(event){
+                  currentFilter = event.target.value;
+                  updateFilter();
+                });
+            });
+
+
+              function updateFilter() {
+                let value = range.value;
+                let filterValue = "";
+                switch(currentFilter){ 
+                    case "blur": filterValue = `blur(${value / 20}px)`; break;
+                    case "brightness": filterValue = `brightness(${value})`; break;
+                    case "contrast": filterValue = `contrast(${value})`; break;
+                    case "grayscale": filterValue = `grayscale(${value})`; break;
+                    case "hue-rotate": `hue-rotate (${value * 1.8}deg)`;
+                    case "invert": filterValue = `invert(${value})`; break;
+                    case "opacity": filterValue = `opacity(${value})`; break;
+                    case "saturate": filterValue = `saturate(${value})`; break;
+                     case "sepia": filterValue = `sepia(${value})`; break;
+                }
+                photo.style.filter = filterValue;
+              }
+        </script>
+    </body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <title>Калькулятор</title>
+    </head>
+        <body>
+               <h1>Калькулятор</h1>
+             <label>Число 1:  <input type="number"   id="num1"> </label><br>
+             <label>Число 2:  <input type="number"   id="num2"> </label><br>
+            <label>Операция:
+                <select id="operations">
+                    <option  value="plus">Сложение</option>
+                    <option  value="minus">Вычитание</option>
+                    <option  value="multiply">Умножение</option>
+                    <option  value="divide">Деление</option>
+                </select>
+            </label><br>
+
+            <button  onclick="calculate()">Вычислить</button>
+            <p id="result">Результат: </p>
+
+
+             <script>
+                        function calculate(){
+                            let num1 = parseFloat (document.getElementById("num1").value);
+                             let num2 = parseFloat (document.getElementById("num2").value);
+                             let op = document.getElementById("operations").value;
+                             let result;
+
+                             if (isNaN(num1) || isNaN(num2)){
+                                result = "Введите оба числа!";
+                             }
+                             else {
+                                switch(op){
+                                    case "plus":
+                                        result = num1 + num2;
+                                        break;
+                                    case "minus":
+                                        result = num1 - num2;
+                                        break;
+                                    case "multiply":
+                                        result = num1 * num2;
+                                        break;
+                                    case "divide":
+                                        result = num2 != 0 ? num1 / num2 : "Не дели на ноль!";
+                                        break;
+                                }
+                             }
+                             document.getElementById("result").textContent = "Результат: " + result;
+                        }
+             </script>
+        </body>
+</html>

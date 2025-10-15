@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+       <meta charset="utf-8">
+       <title>Flex / Grid</title>
+       <style>
+            .container{
+                 border: 3px solid black;
+                 padding: 10px;
+                 margin-top: 10px;
+            }
+       .item{
+           background-color: aquamarine;
+           padding: 20px;
+           text-align: center;
+           margin: 5px;
+       }
+
+         .flex-container{
+             display: flex;
+             flex-wrap: wrap;
+             gap:10px;
+
+             
+         }
+
+         .grid-container{
+             display: grid;
+             gap:10px;
+             border: 3px;
+             border: 3px dashed rgb(56, 38, 38);
+         }
+
+         .item:nth-child(2){ background-color: lightblue;}
+         .item:nth-child(3){ background-color: rgb(30, 66, 78);}
+         .item:nth-child(4){ background-color: rgb(24, 103, 130);}
+         .item:nth-child(5){ background-color: rgb(173, 230, 209);}
+       </style>
+    </head>
+    <body>
+        <div class="container grid-container" style="grid-template-columns: repeat(10, 1fr);">
+             <div class="item">1</div>
+             <div class="item">2</div>
+             <div class="item">3</div>
+             <div class="item">4</div>
+        </div>
+
+
+         <div class="container flex-container">
+             <div class="item">1</div>
+             <div class="item">2</div>
+             <div class="item">3</div>
+             <div class="item">4</div>
+             
+         
+             <div class="item">1</div>
+             <div class="item">2</div>
+             <div class="item">3</div>
+             <div class="item">4</div>
+             <div class="item">1</div>
+             <div class="item">2</div>
+             <div class="item">3</div>
+             <div class="item">4</div>
+             <div class="item">1</div>
+             <div class="item">2</div>
+             <div class="item">3</div>
+             <div class="item">4</div>
+         </div>
+       
+         <div class="container grid-container" style="grid-template-columns: 100px 2fr 1fr;
+          grid-template-rows: 50px 100px; column-gap: 100px; row-gap: 10px;">
+             <div class="item">1</div>
+             <div class="item">2</div>
+             <div class="item">3</div>
+             <div class="item">4</div>
+             
+         
+             <div class="item">1</div>
+             <div class="item">2</div>
+             <div class="item">3</div>
+             <div class="item">4</div>
+             <div class="item">1</div>
+             <div class="item">2</div>
+             <div class="item">3</div>
+             <div class="item">4</div>
+             <div class="item">1</div>
+             <div class="item">2</div>
+             <div class="item">3</div>
+             <div class="item">4</div>
+         </div>
+    </body>
+</html>
+     

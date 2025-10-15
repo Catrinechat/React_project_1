@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <title>Практическая работа №5 JS</title>
+    </head>
+        <body>
+             <script>
+             //Задание 1.
+             let text = prompt("введите строку на подсчёт глассных");
+             let chars = "уеыаоэяиюёУЕЫАОЭЯИЮЁ";
+             let count = 0;
+             for (let ch of text) {
+                if (chars.includes(ch)){
+                    count++;
+                }
+             }
+
+             alert("Количество глассных равно " + count);
+
+            //Задание 2.
+
+             let text2 = prompt("введите строку на подсчёт пробелов");
+             function countSpaces(str){
+                   let countSpaces = 0;
+                   for (let ch of str) {
+                       if (ch == " "){
+                        countSpaces++;
+                   }
+                 }
+                 return countSpaces;
+            }
+            alert(countSpaces(text2));
+
+            // Задание 3.
+           let text3 = prompt("Введите строку для возведения в регистр: ");
+               if (text3.length > 0) {
+                   text3 = text3[0].toUpperCase() + text3.slice(1);
+                   alert(text3);
+               }
+
+
+             </script>
+        </body>
+</html>

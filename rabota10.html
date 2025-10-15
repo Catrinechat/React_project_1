@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+       <meta charset="utf-8">
+       <title>Практическая работа №10</title>
+       <style>
+
+       </style>
+    </head>
+
+    <body>
+      <div style="display:flex;">
+          <div style="flex:1;">
+              <fieldset>
+                <legend>Личная информация</legend>
+                <input type="text" placeholder="Фамилия" name="surname" required> 
+                <hr>
+               <input type="text" placeholder="Имя" name="name" required> 
+               <hr>
+                <input type="text" placeholder="Отчество" name="last_name"> 
+                <hr>
+                 <input type="email" placeholder="Электронная почта" name="email" required>
+                  <hr>
+                  <input type="text" placeholder="Пароль" name="surname" required> 
+                  <hr>
+            
+                  <label>Дата рождения:<input type="date" name="date_of_birth">  </label>
+            <hr>
+                <fieldset>
+                    <legend>Пол</legend>
+                    <label><input type="radio" name="gender" value="male">Мужской</label>
+                    <label><input type="radio" name="gender" value="female">Женский</label>
+                </fieldset>
+
+                </fieldset>
+          </div>
+
+          <div style="flex:1;">
+              <fieldset>
+                <legend>Регистрационные сведения</legend>
+                <label>Программа обучения: 
+                <input type="text" list="info">
+                <datalist id="info">
+
+                    <option value="Группа: FSJ">Fullstack-разрабока на языке JavaScript</option>
+                    <option value="Группа: FSJ">Fullstack-разрабока на языке Pytont</option>
+                    <option value="Группа: FSJ">Fullstack-разрабока на языке JavaScript</option>
+                </datalist>
+                </label>
+                <hr>
+
+                <label>Форма обучения
+                    <select name="type_of_learning">
+                        <option>Очная</option>
+                        <option>Заочная</option>
+                        <option>Очно-заочная</option>
+                    </select>
+                </label>
+                <hr>
+                <label>Аватар: <input type="file" accept="image/*"></label>
+                <hr>
+                <textarea placeholder="Дополнительная информация" rows="10" style="width: 100%;"></textarea>
+            
+            </fieldset> 
+            <input type="checkbox">Даю согласие на обработку персональных данных
+
+                
+          </div>
+      </div>
+      <hr>
+      <button type="button">Готово</button>
+    </body>
+</html>

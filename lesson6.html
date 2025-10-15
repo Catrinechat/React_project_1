@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+    <head>
+       <meta charset="utf-8">
+       <title>Формы и работа с ними</title>
+
+       <style>
+       body {
+         font-family: Arial;
+         margin: 20px;
+         background-color: blueviolet;
+         line-height: 2;
+       }
+
+       form {
+        background-color: rgb(168, 127, 207);
+        padding: 15px;
+        border-radius: 8px;
+        box-shadow: 0px  0px 5px rgb(61, 54, 54);
+        transition: all 0.3s ease;
+       }
+  form:hover {
+     box-shadow: 10px 10px 5px rgb(95, 76, 76);
+     transition: all 0.3s ease;
+  }
+       select{
+        margin: 5pz 0;
+        padding: 5px;
+       }
+
+       input, textarea, select, button{
+        margin: 5pz 0;
+        padding: 5px;
+        border-radius: 10px;
+       }
+
+       fieldset{
+        border-radius: 6px;
+        margin-top: 10px;
+       }
+       </style>
+    </head>
+    <body>
+        <div>
+            <form>
+                <label>ФИО: <input type="text" name="username"></label>
+            </form>
+        </div>
+
+        <div>
+            <h2>Форма для получения данных клиента</h2>
+            <form> 
+                <label>Email: <input type="email" name="email"> </label><br>
+                <label>ФИО: <input type="text" name="fio"> </label><br>
+                <label>Возраст: <input type="number" name="age" min="0" max="120"> </label><br>
+            </form>
+             </div>
+            <div>
+                <h2>Форма для ввода текста</h2>
+                <form>
+                    <label>Комментарий: <br>
+                    <textarea name="comment" rows="5"  style="width: 100%; resize:vertical;"></textarea>
+                    </label>
+                </form>
+            </div>
+
+           <div>
+                <h2>Кнопки</h2>
+             <forme>
+                   <button type="submit">Отправить</button>
+                   <button type="reset">Очистить поля</button>
+                   <button type="button" onclick="alert('Привет мир!')">Нажать для сообщения</button>
+
+            </forme>
+          </div>
+       
+          <div>
+            <h2>Выпадающий список</h2>
+            <form>
+            <Label>Язык программирования
+                <select name="language">
+                    <option>Python</option>
+                    <option>JavaScript</option>
+                    <option>C#</option>
+                    <option>React</option>
+                </select>
+
+            </Label>
+            </form>
+          </div>
+
+
+          <div>
+             <h2>Выпадающий список с группами</h2>
+             <form>
+                 <label>Выберите автомобиль:
+                    <select name="car">
+                        <optgroup style="color:brown;" label="Немецкие">
+                            <option>BMW</option>
+                            <option>Mersedes</option>
+                        </optgroup>
+
+                         <optgroup label="Японские">
+                            <option>Toyota</option>
+                            <option>Honda</option>
+                          </optgroup>  
+                    </select>
+                 </label>
+             </form>
+          </div>
+     <div>
+        <h2>Список с автозаполнением</h2>
+        <form>
+            <label>Введите ваше животное:
+                <input list="animals" name="animal"> 
+            </label>
+             
+            <datalist id="animals">
+                <option value="Кошка">
+                <option value="Собака">
+                <option value="Морская свинка">
+                <option value="Попугай">            
+            </datalist>
+        </form>
+     </div>
+   
+            <div>
+                <h2>Группа полей</h2>
+                <form>
+                    <fieldset>
+                        <legend>Личные данные</legend>
+                <label>Email: <input type="email" name="email"> </label><br>
+                <label>ФИО: <input type="text" name="fio"> </label><br>
+                <label>Возраст: <input type="number" name="age" min="0" max="120"> </label><br>  
+                    </fieldset>
+                </form>
+            </div>
+
+                <div>
+                    <form>
+                        <fieldset>
+                            <legend>Пол</legend>
+                            <label><input type="radio" name="gender" value="male">Мужчина</label>
+                            <label><input type="radio" name="gender" value="male">Женщина</label>
+                            
+                        </fieldset>
+                    </form>
+                </div>
+
+                <div>
+                    <form>
+                        <fieldset>
+                            <legend>Хобби</legend>
+                            <label><input type="checkbox" name="hobby" value="music">Музыка</label>
+                            <label><input type="checkbox" name="hobby" value="sport">Спорт</label>
+                            <label><input type="checkbox" name="hobby" value="travel">Путешествия</label>
+                        </fieldset>
+                    </form>
+                </div>
+
+                <div>
+                      <h1>Даты разные</h1>
+                      <form>
+                        <legend>Дата</legend>
+                        <label>Дата:<input type="date" name="date" ></label><br>
+                        <label>Дата и время:<input type="datetime-local" name="datetime"> </label><br>
+                        <label>Время:<input type="time" name="time"> </label><br>
+                    
+                      </form>
+                </div>
+    </body>
+</html>

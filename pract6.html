@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <title>Практическая работа №6 JS</title>
+    </head>
+        <body>
+             <script>
+             //Задание 1.
+                let n = parseInt(prompt("Введите количество элементов в массиве: "));
+                let numbers = [];
+                for (let i = 0; i < n; i++) {
+                    numbers[i] = parseInt(prompt("Введите элемент:"));
+                }
+               if (numbers.length == 0) {
+                  alert ("Нет значений");
+               }
+               else {
+                 let maxValue = Math.max(...numbers);
+                 alert(maxValue);
+                 let maxIndex = numbers.lastIndexOf(maxValue);
+                 alert("Максимальный элемент: " + maxValue + " Расположенного по индексу " + maxIndex);
+               }
+
+             //Задание 2.
+                  let n1 = parseInt(prompt("Введите количество элементов в массиве: "));
+                let numbers1 = [];
+                if (n1 < 2){
+                    alert("Нужно минимум два элемента ");
+                }
+
+                else {
+                    for (let i = 0; i < n; i++) {
+                    numbers1[i] = parseInt(prompt("Введите элемент: "));
+                }
+            }
+             let result1 = [];
+             for (let i = 1; i < n; i = i + 2) {
+                 result1.push(numbers1[i]);
+             }
+        alert("Нечётные элементы " + result1);
+
+             //Задание 3.
+
+             function sumNegatives(arr) {
+                   let first = arr.findIndex(x => x < 0);
+                   let end = arr.lastIndexOf(arr.findLast(x => x < 0));
+                   if (first == -1 || end == -1 || first == end){
+                    return 0;
+                   }
+                   
+                  let result2 = arr.slice(first + 1, end);
+                  let sum = 0;
+                  for (let x of result2) {
+                    sum = sum + x;
+                    
+                  }
+                  return sum;
+             }
+
+            let testArr = [2, 15, 67, -2, 8, 12, 47, -6, -9, 2];
+            alert(sumNegatives(testArr));
+
+             //Задание 4.
+              let n3 = parseInt(prompt("Введите количество элементов в массиве: "));
+                let numbers3 = [];
+
+                for (let i = 0; i < n; i++) {
+                  numbers3[i] = parseInt(prompt("Введите элемент: "));
+                }
+                     let result3 = [];
+                     for (let i = 1; i < n; i+=2){
+                        result3.push(numbers3[i]);
+                     }
+            
+        alert("Содержимое массива " + result3 + "\nДлина массива " + result3.length);
+
+
+             //Задание 5.
+
+               let n4 = parseInt(prompt("Введите количество элементов в массиве: "));
+                let numbers4 = [];
+
+                for (let i = 0; i < n; i++) {
+                  numbers4[i] = parseInt(prompt("Введите элемент: "));
+                }
+                  numbers4.sort(function(a, b){return b - a});
+                  alert(numbers4);
+              
+
+             </script>
+        </body>
+</html>

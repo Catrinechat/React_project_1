@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <title>Создание форм и событийJS</title>
+    </head>
+        <body>
+            <h2>Форма авторизации</h2>
+            <form id="myForm">
+                 <label>Логин: <input type="text" id="login"> </label><br>
+                  <label>Пароль: <input type="password" id="password"> </label><br>
+                  <button type="submit">Войти</button>
+                  <button type="reset">Стереть данные</button>
+            </form>
+            <div id="box">Наведи мышь</div>
+
+              <h3>События в системе:</h3>
+              <div id="log"></div>
+
+             <script>
+                function  logging(text){
+                    let logs = document.getElementById("log");
+                    logs.innerHTML += text + "<br>";
+                }
+                   let form = document.getElementById("myForm");
+
+                  form.addEventListener("submit", function(event){
+                     event.preventDefault();
+                     logging("Форма была отправлена!")
+                  });
+             
+                  form.addEventListener("reset", function(event){
+                     logging("Форма очищена!")
+                  });
+
+                  document.getElementById("login").addEventListener("input", function(event){
+                     logging("Ввод данных " + this.value);
+                  });
+             
+                  document.getElementById("login").addEventListener("change", function(event){
+                     logging("Данные изменены " + this.value);
+                  });
+             
+                  document.getElementById("login").addEventListener("focus", function(event){
+                     logging("Пользователь нажал на поле ввода " + this.value);
+                  });
+
+                  document.getElementById("login").addEventListener("blur", function(event){
+                     logging("Пользователь ушёл с поля ввода " + this.value);
+                  });
+
+             
+                //   Перехват событий(пользователь нажал на кнопку)
+          document.addEventListener("keyup", function(event) {
+            logging("Пользователь отпустил кнопку" + event.key);
+          });  
+       document.addEventListener("keydown", function(event) {
+            logging("Пользователь нажал кнопку" + event.key);
+          });  
+
+          let box =document.getElementById("box");
+
+          box.addEventListener("mouseover", function(event){
+             logging("Пользователь навелся на элемент");
+          });
+
+          box.addEventListener("mouseout", function(event){
+             logging("Пользователь ушёл с элемента");
+          });
+          box.addEventListener("click", function(event){
+             logging("Пользователь нажал на  элемент");
+          });
+
+          box.addEventListener("dblclick", function(event){
+             logging("Пользователь нажал на  элемент два раза");
+          });
+
+
+             </script>
+        </body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <title>Практическая работа №9 JS</title>
+    </head>
+        <body>
+            <!-- Задача 1 -->
+               <h2>Список совершеннолетних клиентов</h2>
+               <button id="createClient" onclick="addClients()">Начать ввод клиентов</button>
+               <pre id="result"></p>
+
+             <script>
+                class Client {
+                    constructor(id, FIO, age){
+                        this.id = id;
+                        this.FIO = FIO;
+                        this.age = age;
+
+                    }
+                }
+
+             let clients = []
+
+             function addClients(){
+                let id = 1;
+                while(true){
+                    let FIO = prompt(` Введите ФИО клиента №${id}: `);
+                    let age = prompt(`Введите возраст клиента №${id}:`);
+                    clients.push(new Client(id, FIO, age));
+                    let again = confirm("Хотите продолжить ввод?");
+                    if (!again) {
+                        break;
+                    }
+                    id++;
+                }
+                let adults = clients.filter(cl => cl.age >= 18);
+                let result = [];
+                
+                for (let i = 0; i < adults.length; i++){
+                    let client_human = adults[i];
+                    let FIO_split = client_human.FIO.split(" ");
+                    
+                    let result_human = `${client_human.id} ${FIO_split[0]} ${FIO_split[1][0]}. ${FIO_split[2][0]}. (${client_human.age} лет)`;
+                    result.push(result_human);
+                }
+                document.getElementById("result").textContent = result.join("\n");
+             }
+            
+
+             </script>
+        </body>
+</html>

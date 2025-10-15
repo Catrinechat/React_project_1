@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <title>Практическая работа №3</title>
+    </head>
+        <body>
+    
+             <script>
+            // 1 задача
+        //      let numA = parseInt(prompt("Введите число A:"));
+        //      let numB = parseInt(prompt("Введите число B:"));
+        //      let result = "";
+
+        //       if (numA > numB) {
+        //         for(let i =numA; i >= numB; i--){
+        //             result = result + i + " ";
+        //         }
+        //         alert(result);
+        //      }
+        //  else{
+        //     alert("Ошибка! Число А не больше числа Б.");
+        //  }
+
+           // 2 задача
+            //   let numN = parseInt(prompt("Введите  сколько чисел вы хотите ввести:"));
+            //   let count = 0;
+
+            //   for (let i = 1; i <= numN; i++){
+            //      let num = parseInt(prompt("Введите число: ")); 
+            //      if (num > 5 && num < 10) {
+            //         count++;
+            //      }
+            //   }
+            //   alert("Количество чисел больше 5 и меньше 10 равно: " + count);
+  
+
+//    2 вариант 2    задачи
+
+          let numN = parseInt(prompt("Введите  сколько чисел вы хотите ввести:"));
+              let numbers = [];
+              let count = 0;
+
+              for (let i = 1; i <= numN; i++){
+                 numbers.push(parseInt(prompt("Введите число: "))); 
+              }
+                for (let i = 0; i < numbers.length; i++){
+                    if (numbers[i] > 5 && numbers[i] < 10){
+                        count++;
+                    }
+                }
+              
+              alert("Количество чисел больше 5 и меньше 10 равно: " + count);
+
+            //   3 задача
+            //   let numN2 = parseInt(prompt("Введите  сколько чисел вы хотите ввести:"));
+            //   let minVal = parseInt(prompt("Введите число:"));
+
+            //   for (let i = 1; i < numN2; i++){
+            //      let num = parseInt(prompt("Введите число: ")); 
+            //      if (num < minVal) {
+            //         minVal = num;
+            //      }
+            //   }
+            //   alert("Минимальное число: " + minVal);
+              
+            //   4 задача
+            //    let numA4 = parseInt(prompt("Введите  число А:"));
+            //    let numN4 = parseInt(prompt("Введите  число N:"));
+            //    let sum = 1;
+
+            //    for (let i = 1; i <= numN4; i++){
+            //         if (i % 2 == 0){
+            //             sum = sum - Math.pow(numA4, i);
+            //         }
+            //         else {
+            //             sum = sum + Math.pow(numA4, i);
+            //         }
+            //    }
+            //         alert("Итог: " + sum);
+
+
+             </script>
+        </body>
+</html>

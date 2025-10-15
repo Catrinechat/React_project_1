@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <style>
+             p{
+                color:coral;
+                font-size: 20pt;
+             }
+             .light{
+                background-color:red ;
+                font-weight: bold;
+             }
+             #main{
+                font-size: 35pt ;
+                color:blue;
+                border: 3px solid blueviolet;
+             }
+
+             input[type="text"]{
+                border:3px solid brown;
+                padding:5px;
+             }
+
+             input[type="password"]{
+                border: 2px dashed gold;
+             }
+             input[type="file"]{
+                border: 6px solid green;
+             }
+
+             div p{
+                color:rgb(7, 66, 66);
+                font-size: 20pt;
+             }
+             div >p{
+                 background-color: orange;
+             }
+
+             h3 + p{
+                color:blue;
+                font-size: italic;
+             }
+
+             h1~p {
+             color: rgb(37, 203, 25);
+             font-style: italic;
+             }
+            h2~p{
+                color:blueviolet;
+
+            }
+        </style>
+    </head>
+    <body>
+     <p> текст </p>
+      <p class="light">Первый текст обработки селектором</p>
+      <p id="main"> текст </p>
+
+      <input  type="text"  placeholder="Введите текст">
+      <input  type="password"  placeholder="Введите пароль">
+      <input  type="file"  placeholder="Выберите файл">
+      <div>
+        <p>Текст обработки</p>
+      </div>
+        <p>Текст не обработан</p>
+
+
+        <div>
+            <p>Прямой потомок</p>
+        </div>
+        <div>
+        <span><p>Обернутый элемент</p></span>
+        </div>
+
+        <h3>
+         Заголовок перед текстом  
+        </h3>
+        <div class="style_h">
+         <p>Текст 1</p>
+          <p>Текст 2</p>
+        </div>
+
+        <h2>Заголовок новый</h2>
+        <p>Текст 1</p>
+        <p>Текст 2</p>
+    </body>
+</html>

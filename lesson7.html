@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+       <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+       <link rel="icon"  href="chaton.png" type="image/png">
+       <title>Сайт-визитка зоомагазина Кеша</title>
+       <style>
+
+     body{
+        font-family: Arial;
+        color: black;
+     }
+ 
+          .custom-cursor{
+            cursor: url('resized-16x16-image.png'),auto;
+        } 
+
+        .menu{
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            border: 3px solid  rgb(27, 72, 14);
+            gap: 10px;
+            padding: 10px;
+            border-radius: 10px;
+        }
+          .menu img{
+         width: 120px;
+         border-radius: 10px;
+        }
+      
+           .menu a{
+                    text-decoration: none;
+                     color: rgb(13, 86, 28);
+                    border: 3px solid rgb(18, 189, 29);
+                     background-color: white;
+                     padding:  12px 20px;
+                     border-radius: 6px;
+           }
+
+             .menu a:hover{
+                text-decoration: none;
+                background-color: rgb(124, 100, 6);
+                color: white;
+             }
+
+         .conteiner{
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            border: 3px solid rgb(147, 73, 9);
+            padding: 20px;
+            margin: 20px;
+            border-radius: 10px;
+
+         }
+         .layer{
+             border:2px solid black;
+             display: flex;
+             flex-direction: column;
+             gap: 10px;
+             padding: 15px;
+             border-radius: 10px;
+         } 
+
+               .layer img{
+                width: 170px;
+                height: 140px;
+                gap: 10px;
+                border-radius: 10px;
+               }
+
+           
+                 .footer{
+                    position: fixed;
+                    bottom: 15px;
+                    right: 15px;
+
+                 }
+                .footer a{
+                     border: 3px solid rgb(174, 76, 10);
+                     color: rgb(5, 73, 25);
+                     background-color: white;
+                     padding:  12px 20px;
+                     border-radius: 6px;
+                }
+         .quote::before{
+               content:"🐈🐾🐾";
+           }
+           button{
+        margin: 5pz 0;
+        padding: 5px;
+        border-radius: 10px;
+       }
+         .overflow-container{
+              width:300px;
+              height: 80px;
+              border: 3px solid green;
+              margin: 10px 0;
+              padding: 5px;
+              overflow: scroll;
+           }
+       </style>
+    </head> 
+
+    <body>
+        <div class="menu quote">
+            <img src="Картинки/логотип зоо.jpeg" alt="Логотип">
+            Зоомагазин Кеша
+            <a href="#layer 1">Категории</a>
+            <a href="#layer 2">Слой 2</a>
+            <a href="#layer 3">Слой 3</a>
+            <a href="#layer 4">Контакты</a>
+        </div>
+
+         <div  class="conteiner custom-cursor">
+
+            <div class="layer" id="layer 1" >
+      <h2>Категории</h2>
+            <div>
+                       <img src="Картинки/кот на траве.jpg">
+                       <img src="Картинки/морск. свин.jpg">
+                       <img src="Картинки/Пес.jpg">
+                       <img src="Картинки/попугаи.jpg">
+                       <img src="Картинки/рыбки.jpg">
+                </div>
+      <p>Какой-то текст</p>
+
+            </div>
+
+            <div class="layer" id="layer 2">
+              <h2>Слой 2</h2>
+               <button type="submit">Отправить</button>
+                   <button type="reset">Очистить поля</button>
+               <p>Какой-то текст</p>
+            </div>
+
+            <div class="overflow-container layer"  id="layer 3">
+             <h2>Слой 3</h2>
+             <p>Какой-то текст</p>
+            </div>
+
+            <div class="layer"   id="layer 4">
+              <h2>Контакты</h2>
+              <p>Какой-то текст</p>
+            </div>
+         </div>
+
+            <div class="footer">
+                <a href="#layer 1">В начало</a>
+            </div>
+    </body>
+</html>

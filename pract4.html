@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <title>Практическая работа №4</title>
+    </head>
+        <body>
+             <script>
+               // Задача 1
+                function max(a,b){
+                     if(a > b){
+                        return a;
+                     } 
+                     else{
+                        return b;
+                     }
+                }
+                let numA = Number(prompt("Введите число А:"));
+                let numB = Number(prompt("Введите число B:"));
+
+                alert(max(numA,numB));
+// 2 вариант 1 задачи
+                function max(a,b){
+                let numA = Number(prompt("Введите число А:"));
+                let numB = Number(prompt("Введите число B:"));
+                          if (numA > numB) {
+                           return numA;
+                          }
+                          else {
+                           return numB;
+                          }
+                }
+                 alert(max());
+// Задача 2
+
+
+            function discriminant(a, b, c) {
+               return b * b - 4 * a * c;
+            }
+             let numD = Number(prompt("Введите число A:"));
+             let numE = Number(prompt("Введите число B:"));
+             let numF = Number(prompt("Введите число C:"));
+
+             alert(discriminant(numD, numE, numF));
+
+             </script>
+        </body>
+</html>
